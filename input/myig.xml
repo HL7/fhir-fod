@@ -1,16 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Start by finding all references to "myig" and updating to appropriate text for your IG, including changing realm -->
 <ImplementationGuide xmlns="http://hl7.org/fhir" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://hl7.org/fhir ../input-cache/schemas/R4/fhir-single.xsd">
-  <id value="example.fhir.us.fod"/>
+  <id value="hl7.fhir.us.fod"/>
   <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
     <valueCode value="informative"/> 
   </extension> 
   <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm">
-    <valueInteger value="1"/> 
+    <valueInteger value="1"/>
   </extension>
-  <url value="http://example.org/fhir/us/fod/ImplementationGuide/example.fhir.us.fod"/>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-wg">
+    <valueCode value="pher"/>
+  </extension>
+  <url value="http://hl7.org/fhir/us/fod/ImplementationGuide/hl7.fhir.us.fod"/>
   <!-- This version will propagate to all artifacts unless the "propagate-version" extension is overridden -->
-  <version value="0.2.0"/>
+  <version value="1.0.0-ballot"/>
   <name value="FactOfDeathExchange"/>
   <title value="Fact of Death Exchange FHIR Implementation Guide"/>
   <status value="draft"/>
@@ -34,7 +37,7 @@
       <code value="US"/>
     </coding>
   </jurisdiction>
-  <packageId value="example.fhir.us.fod"/>
+  <packageId value="hl7.fhir.us.fod"/>
   <!-- This should be changed to 'not-open-source' or another license if appropriate for non-HL7-published content -->
   <license value="CC0-1.0"/>
   <!-- This is whatever FHIR version(s) the IG artifacts are targeting (not the version of this file, which should always be 'current release') -->
@@ -66,58 +69,58 @@
       inappropriate to use the defaults.  Feel free to provide feedback about the defaults... -->
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-example-actor">
-        <valueCanonical value="http://example.org/fhir/us/fod/ActorDefinition/fod-death-record-source"/>
+        <valueCanonical value="http://hl7.org/fhir/us/fod/ActorDefinition/fod-death-record-source"/>
       </extension>
       <reference>
         <reference value="Bundle/fod-notification-hospital-example"/>
       </reference>
       <name value="Notification - hospital inpatient death"/>
       <description value="A death registered in a hospital, with full matching demographics and an exact date and time of death."/>
-      <exampleCanonical value="http://example.org/fhir/us/fod/StructureDefinition/fod-notification-bundle"/>
+      <exampleCanonical value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-notification-bundle"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-example-actor">
-        <valueCanonical value="http://example.org/fhir/us/fod/ActorDefinition/fod-death-record-source"/>
+        <valueCanonical value="http://hl7.org/fhir/us/fod/ActorDefinition/fod-death-record-source"/>
       </extension>
       <reference>
         <reference value="Bundle/fod-notification-home-partial-date-example"/>
       </reference>
       <name value="Notification - death at home, partial date"/>
       <description value="A death at home where only the month and year are known, and where the decedent has no Social Security Number on the record."/>
-      <exampleCanonical value="http://example.org/fhir/us/fod/StructureDefinition/fod-notification-bundle"/>
+      <exampleCanonical value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-notification-bundle"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-example-actor">
-        <valueCanonical value="http://example.org/fhir/us/fod/ActorDefinition/fod-death-record-source"/>
+        <valueCanonical value="http://hl7.org/fhir/us/fod/ActorDefinition/fod-death-record-source"/>
       </extension>
       <reference>
         <reference value="Bundle/fod-void-example"/>
       </reference>
       <name value="Void"/>
       <description value="A sender reporting that a previously sent death should be voided."/>
-      <exampleCanonical value="http://example.org/fhir/us/fod/StructureDefinition/fod-notification-bundle"/>
+      <exampleCanonical value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-notification-bundle"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-example-actor">
-        <valueCanonical value="http://example.org/fhir/us/fod/ActorDefinition/fod-death-record-source"/>
+        <valueCanonical value="http://hl7.org/fhir/us/fod/ActorDefinition/fod-death-record-source"/>
       </extension>
       <reference>
         <reference value="Bundle/fod-correction-example"/>
       </reference>
       <name value="Correction"/>
       <description value="A sender correcting information in a previously sent death."/>
-      <exampleCanonical value="http://example.org/fhir/us/fod/StructureDefinition/fod-notification-bundle"/>
+      <exampleCanonical value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-notification-bundle"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-example-actor">
-        <valueCanonical value="http://example.org/fhir/us/fod/ActorDefinition/fod-notification-receiver"/>
+        <valueCanonical value="http://hl7.org/fhir/us/fod/ActorDefinition/fod-notification-receiver"/>
       </extension>
       <reference>
         <reference value="Bundle/fod-acknowledgement-nomatch-example"/>
       </reference>
       <name value="Acknowledgement - no match found"/>
       <description value="A receiver reporting that a notification arrived cleanly but matched no patient record."/>
-      <exampleCanonical value="http://example.org/fhir/us/fod/StructureDefinition/fod-acknowledgement-bundle"/>
+      <exampleCanonical value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-acknowledgement-bundle"/>
     </resource>
     <page>
       <!-- The root will always be toc.html - the template will force it if you don't do it -->
@@ -164,7 +167,7 @@
     <!-- releaselabel should be the ballot status for HL7-published IGs. -->
     <parameter>
       <code value="releaselabel"/>
-      <value value="CI Build"/>
+      <value value="STU 1 Ballot"/>
     </parameter>
     <parameter>
       <code value="find-other-resources"/>

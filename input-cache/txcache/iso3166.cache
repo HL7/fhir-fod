@@ -1,35 +1,51 @@
 -------------------------------------------------------------------------------------
-{"hierarchical" : false, "valueSet" :{
-  "resourceType" : "ValueSet",
-  "compose" : {
-    "inactive" : true,
-    "include" : [{
-      "system" : "urn:iso:std:iso:3166",
-      "filter" : [{
-        "property" : "code",
-        "op" : "regex",
-        "value" : "^[A-Z]{3}$"
-      }]
-    }]
-  }
+{"hierarchical" : false, "url": "http://hl7.org/fhir/ValueSet/iso3166-1-3", "version": "4.0.1", "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
+  "url" : "http://hl7.org/fhir/ValueSet/iso3166-1-3",
+  "version" : "4.0.1",
+  "name" : "Iso3166-1-3",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:2468ad4f-9ce8-40d1-9301-67bec05600ce",
-    "timestamp" : "2026-08-07T21:56:43.406Z",
+    "identifier" : "urn:uuid:1e70dc7c-c96b-41da-afaa-9bf27419ab47",
+    "timestamp" : "2026-12-17T14:43:14.867Z",
     "total" : 249,
     "offset" : 0,
     "parameter" : [{
       "name" : "excludeNested",
       "valueBoolean" : true
-    },
-    {
-      "name" : "includeDefinition",
-      "valueBoolean" : false
     },
     {
       "name" : "offset",
@@ -1293,37 +1309,53 @@ e: {
   "error" : ""
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : false, "valueSet" :{
-  "resourceType" : "ValueSet",
-  "compose" : {
-    "inactive" : true,
-    "include" : [{
-      "system" : "urn:iso:std:iso:3166",
-      "filter" : [{
-        "property" : "code",
-        "op" : "regex",
-        "value" : "^[A-Z]{2}$"
-      }]
-    }]
-  }
+{"hierarchical" : false, "url": "http://hl7.org/fhir/ValueSet/iso3166-1-2", "version": "4.0.1", "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
+  "url" : "http://hl7.org/fhir/ValueSet/iso3166-1-2",
+  "version" : "4.0.1",
+  "name" : "Iso3166-1-2",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:654a6a16-1129-4aab-b43b-ca15b00142cf",
-    "timestamp" : "2026-08-07T21:56:43.551Z",
-    "total" : 291,
+    "identifier" : "urn:uuid:3f629ff3-7deb-4647-99c8-deae13b32059",
+    "timestamp" : "2026-12-17T14:43:14.908Z",
+    "total" : 317,
     "offset" : 0,
     "parameter" : [{
       "name" : "excludeNested",
       "valueBoolean" : true
-    },
-    {
-      "name" : "includeDefinition",
-      "valueBoolean" : false
     },
     {
       "name" : "offset",
@@ -1336,6 +1368,10 @@ e: {
     {
       "name" : "used-codesystem",
       "valueUri" : "urn:iso:std:iso:3166|2018"
+    }],
+    "property" : [{
+      "code" : "status",
+      "uri" : "http://hl7.org/fhir/concept-properties#status"
     }],
     "contains" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -2584,6 +2620,11 @@ e: {
     },
     {
       "system" : "urn:iso:std:iso:3166",
+      "code" : "EU",
+      "display" : "European Union"
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
       "code" : "AA",
       "display" : "User-assigned"
     },
@@ -2791,43 +2832,309 @@ e: {
       "system" : "urn:iso:std:iso:3166",
       "code" : "ZZ",
       "display" : "Unknown or Invalid Territory"
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "AN",
+      "display" : "Netherlands Antilles",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "BU",
+      "display" : "Burma",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "CS",
+      "display" : "Serbia and Montenegro (earlier, Czechoslovakia)",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "CT",
+      "display" : "Canton and Enderbury Islands",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "DD",
+      "display" : "German Democratic Republic",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "DY",
+      "display" : "Dahomey",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "FQ",
+      "display" : "French Southern and Antarctic Territories",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "FX",
+      "display" : "France, Metropolitan",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "HV",
+      "display" : "Upper Volta",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "JT",
+      "display" : "Johnston Island",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "MI",
+      "display" : "Midway Islands",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "NH",
+      "display" : "New Hebrides",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "NQ",
+      "display" : "Dronning Maud Land",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "NT",
+      "display" : "Neutral Zone",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "PC",
+      "display" : "Pacific Islands (Trust Territory)",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "PU",
+      "display" : "United States Miscellaneous Pacific Islands",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "PZ",
+      "display" : "Panama Canal Zone",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "RH",
+      "display" : "Southern Rhodesia",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "SU",
+      "display" : "USSR",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "TP",
+      "display" : "East Timor",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "VD",
+      "display" : "Viet-Nam, Democratic Republic of",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "WK",
+      "display" : "Wake Island",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "YD",
+      "display" : "Yemen, Democratic",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "YU",
+      "display" : "Yugoslavia",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166",
+      "inactive" : true,
+      "code" : "ZR",
+      "display" : "Zaire",
+      "property" : [{
+        "code" : "status",
+        "valueCode" : "inactive"
+      }]
     }]
   }
 },
   "error" : ""
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : false, "valueSet" :{
-  "resourceType" : "ValueSet",
-  "compose" : {
-    "inactive" : true,
-    "include" : [{
-      "system" : "urn:iso:std:iso:3166",
-      "filter" : [{
-        "property" : "code",
-        "op" : "regex",
-        "value" : "^[0-9]{3}$"
-      }]
-    }]
-  }
+{"hierarchical" : false, "url": "http://hl7.org/fhir/ValueSet/iso3166-1-N", "version": "4.0.1", "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
+  "url" : "http://hl7.org/fhir/ValueSet/iso3166-1-N",
+  "version" : "4.0.1",
+  "name" : "Iso3166-1-N",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:cd83f560-3448-41c8-bb47-47ad44dba154",
-    "timestamp" : "2026-08-07T21:56:43.686Z",
+    "identifier" : "urn:uuid:fab6d4ae-b821-4b1c-b580-032ab49d5e31",
+    "timestamp" : "2026-12-17T14:43:14.949Z",
     "total" : 249,
     "offset" : 0,
     "parameter" : [{
       "name" : "excludeNested",
       "valueBoolean" : true
-    },
-    {
-      "name" : "includeDefinition",
-      "valueBoolean" : false
     },
     {
       "name" : "offset",

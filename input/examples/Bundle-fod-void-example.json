@@ -3,7 +3,7 @@
   "id" : "fod-void-example",
   "meta" : {
     "profile" : [
-      "http://example.org/fhir/us/fod/StructureDefinition/fod-void-bundle"
+      "http://hl7.org/fhir/us/fod/StructureDefinition/fod-notification-bundle"
     ]
   },
   "language" : "en",
@@ -27,7 +27,7 @@
         "id" : "MI-FOD-2026-FHIRID",
         "meta" : {
           "profile" : [
-             "http://somewhere.org/fhir/us/fod/StructureDefinition/fod-message-header"
+             "http://hl7.org/fhir/us/fod/StructureDefinition/fod-message-header"
           ]
         },
         "language" : "en",
@@ -35,7 +35,7 @@
           "status" : "final"
         },
         "eventCoding" : {
-          "system" : "http://somewhere.org/fhir/us/fod/CodeSystem/fod-d-event-cs",
+          "system" : "http://hl7.org/fhir/us/fod/CodeSystem/fod-notification-event-cs",
           "code" : "fact-of-death-void"
         },
         "destination" : [
@@ -69,7 +69,7 @@
         "id" : "fod-decedent-hospital-example",
         "meta" : {
           "profile" : [
-            "http://somewhere.org/fhir/us/fod/StructureDefinition/fod-decedent"
+            "http://hl7.org/fhir/us/fod/StructureDefinition/fod-decedent"
           ]
         },
         "language" : "en",
