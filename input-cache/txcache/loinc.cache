@@ -19,9 +19,9 @@ v: {
   "display" : "Date and time of death [TimeStamp]",
   "code" : "81956-5",
   "system" : "http://loinc.org",
-  "version" : "2.82",
+  "version" : "2.83",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#81956-5 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#81956-5\"\n4ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n4ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n4ms http://loinc.org/vs|2.82: Code \"81956-5\" found in http://loinc.org|2.82",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#81956-5 (\"undefined\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#81956-5\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at CodeableConcept.coding[0]\n1ms http://loinc.org/vs|2.83: Code \"81956-5\" found in http://loinc.org|2.83",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -48,9 +48,9 @@ v: {
   "display" : "Date and time pronounced dead [US Standard Certificate of Death]",
   "code" : "80616-6",
   "system" : "http://loinc.org",
-  "version" : "2.82",
+  "version" : "2.83",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#80616-6 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#80616-6\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"80616-6\" found in http://loinc.org|2.82",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#80616-6 (\"undefined\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#80616-6\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at CodeableConcept.coding[0]\n1ms http://loinc.org/vs|2.83: Code \"80616-6\" found in http://loinc.org|2.83",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -77,9 +77,105 @@ v: {
   "display" : "Location of death",
   "code" : "58332-8",
   "system" : "http://loinc.org",
-  "version" : "2.82",
+  "version" : "2.83",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#58332-8 (\"undefined\")]\"\n3ms http://loinc.org/vs|2.82: Check \"http://loinc.org#58332-8\"\n4ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n4ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n4ms http://loinc.org/vs|2.82: Code \"58332-8\" found in http://loinc.org|2.82",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#58332-8 (\"undefined\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#58332-8\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at CodeableConcept.coding[0]\n1ms http://loinc.org/vs|2.83: Code \"58332-8\" found in http://loinc.org|2.83",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"op": "lookup-properties", "system" : "http://loinc.org", "version" : null, "code" : "81956-5", "properties" : ["EXAMPLE_UCUM_UNITS", "ORDER_OBS", "PROPERTY", "PanelType", "SCALE_TYP", "TIME_ASPCT", "UNITSREQUIRED"]}####
+p: {
+  "properties" : {"EXAMPLE_UCUM_UNITS":["{tmstp}"],"ORDER_OBS":["Observation"],"PROPERTY":["LP6882-7"],"SCALE_TYP":["LP7753-9"],"TIME_ASPCT":["LP6960-1"]}
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://loinc.org",
+  "code" : "LP6960-1"
+}, "valueSet" :null, "langs":"", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Pt",
+  "code" : "LP6960-1",
+  "system" : "http://loinc.org",
+  "version" : "2.83",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#LP6960-1 (\"undefined\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#LP6960-1\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at Coding\n1ms http://loinc.org/vs|2.83: Code \"LP6960-1\" found in http://loinc.org|2.83",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://loinc.org",
+  "code" : "LP7753-9"
+}, "valueSet" :null, "langs":"", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Qn",
+  "code" : "LP7753-9",
+  "system" : "http://loinc.org",
+  "version" : "2.83",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n0ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#LP7753-9 (\"undefined\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#LP7753-9\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at Coding\n1ms http://loinc.org/vs|2.83: Code \"LP7753-9\" found in http://loinc.org|2.83",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"op": "lookup-properties", "system" : "http://loinc.org", "version" : null, "code" : "80616-6", "properties" : ["EXAMPLE_UCUM_UNITS", "ORDER_OBS", "PROPERTY", "PanelType", "SCALE_TYP", "TIME_ASPCT", "UNITSREQUIRED"]}####
+p: {
+  "properties" : {"EXAMPLE_UCUM_UNITS":["{TmStp}"],"ORDER_OBS":["Observation"],"PROPERTY":["LP6882-7"],"SCALE_TYP":["LP7753-9"],"TIME_ASPCT":["LP6960-1"]}
+}
+-------------------------------------------------------------------------------------
+{"op": "lookup-properties", "system" : "http://loinc.org", "version" : null, "code" : "58332-8", "properties" : ["EXAMPLE_UCUM_UNITS", "ORDER_OBS", "PROPERTY", "PanelType", "SCALE_TYP", "TIME_ASPCT", "UNITSREQUIRED"]}####
+p: {
+  "properties" : {"PROPERTY":["LP6825-6"],"SCALE_TYP":["LP7750-5"],"TIME_ASPCT":["LP6960-1"],"UNITSREQUIRED":["N"]}
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://loinc.org",
+  "code" : "LP7750-5"
+}, "valueSet" :null, "langs":"", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Nom",
+  "code" : "LP7750-5",
+  "system" : "http://loinc.org",
+  "version" : "2.83",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#LP7750-5 (\"undefined\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#LP7750-5\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at Coding\n1ms http://loinc.org/vs|2.83: Code \"LP7750-5\" found in http://loinc.org|2.83",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -107,39 +203,9 @@ v: {
   "display" : "Date and time of death [TimeStamp]",
   "code" : "81956-5",
   "system" : "http://loinc.org",
-  "version" : "2.82",
+  "version" : "2.83",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#81956-5 (\"Date+time of death\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#81956-5\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"81956-5\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "58332-8",
-    "display" : "Location of death"
-  }]
-}, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en"
-  }]
-}}####
-v: {
-  "display" : "Location of death",
-  "code" : "58332-8",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#58332-8 (\"Location of death\")]\"\n3ms http://loinc.org/vs|2.82: Check \"http://loinc.org#58332-8\"\n4ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n4ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n4ms http://loinc.org/vs|2.82: Code \"58332-8\" found in http://loinc.org|2.82",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#81956-5 (\"Date+time of death\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#81956-5\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at CodeableConcept.coding[0]\n1ms http://loinc.org/vs|2.83: Code \"81956-5\" found in http://loinc.org|2.83",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -167,9 +233,39 @@ v: {
   "display" : "Date and time pronounced dead [US Standard Certificate of Death]",
   "code" : "80616-6",
   "system" : "http://loinc.org",
-  "version" : "2.82",
+  "version" : "2.83",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#80616-6 (\"Date and time pronounced dead [US Standard Certificate of Death]\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#80616-6\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"80616-6\" found in http://loinc.org|2.82",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#80616-6 (\"Date and time pronounced dead [US Standard Certificate of Death]\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#80616-6\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at CodeableConcept.coding[0]\n1ms http://loinc.org/vs|2.83: Code \"80616-6\" found in http://loinc.org|2.83",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "coding" : [{
+    "system" : "http://loinc.org",
+    "code" : "58332-8",
+    "display" : "Location of death"
+  }]
+}, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Location of death",
+  "code" : "58332-8",
+  "system" : "http://loinc.org",
+  "version" : "2.83",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#58332-8 (\"Location of death\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#58332-8\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at CodeableConcept.coding[0]\n1ms http://loinc.org/vs|2.83: Code \"58332-8\" found in http://loinc.org|2.83",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -179,7 +275,7 @@ v: {
 {"code" : {
   "system" : "http://loinc.org",
   "code" : "81956-5"
-}, "valueSet" :null, "langs":"en, en-US", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+}, "valueSet" :null, "langs":"en, en-US", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "isDefaultLang":"true", "profile": {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
@@ -194,9 +290,9 @@ v: {
   "display" : "Date and time of death [TimeStamp]",
   "code" : "81956-5",
   "system" : "http://loinc.org",
-  "version" : "2.82",
+  "version" : "2.83",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#81956-5 (\"undefined\")]\"\n3ms http://loinc.org/vs|2.82: Check \"http://loinc.org#81956-5\"\n4ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n4ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at Coding\n4ms http://loinc.org/vs|2.82: Code \"81956-5\" found in http://loinc.org|2.82",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#81956-5 (\"undefined\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#81956-5\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at Coding\n1ms http://loinc.org/vs|2.83: Code \"81956-5\" found in http://loinc.org|2.83",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -206,7 +302,7 @@ v: {
 {"code" : {
   "system" : "http://loinc.org",
   "code" : "80616-6"
-}, "valueSet" :null, "langs":"en, en-US", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+}, "valueSet" :null, "langs":"en, en-US", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "isDefaultLang":"true", "profile": {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
@@ -221,9 +317,9 @@ v: {
   "display" : "Date and time pronounced dead [US Standard Certificate of Death]",
   "code" : "80616-6",
   "system" : "http://loinc.org",
-  "version" : "2.82",
+  "version" : "2.83",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#80616-6 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#80616-6\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at Coding\n3ms http://loinc.org/vs|2.82: Code \"80616-6\" found in http://loinc.org|2.82",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#80616-6 (\"undefined\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#80616-6\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at Coding\n1ms http://loinc.org/vs|2.83: Code \"80616-6\" found in http://loinc.org|2.83",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -233,7 +329,7 @@ v: {
 {"code" : {
   "system" : "http://loinc.org",
   "code" : "58332-8"
-}, "valueSet" :null, "langs":"en, en-US", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+}, "valueSet" :null, "langs":"en, en-US", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "isDefaultLang":"true", "profile": {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
@@ -248,357 +344,9 @@ v: {
   "display" : "Location of death",
   "code" : "58332-8",
   "system" : "http://loinc.org",
-  "version" : "2.82",
+  "version" : "2.83",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#58332-8 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#58332-8\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at Coding\n3ms http://loinc.org/vs|2.82: Code \"58332-8\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "81956-5"
-  }]
-}, "langs":"en-US", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Date and time of death [TimeStamp]",
-  "code" : "81956-5",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#81956-5 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#81956-5\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"81956-5\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "80616-6"
-  }]
-}, "langs":"en-US", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Date and time pronounced dead [US Standard Certificate of Death]",
-  "code" : "80616-6",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#80616-6 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#80616-6\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"80616-6\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "58332-8"
-  }]
-}, "langs":"en-US", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Location of death",
-  "code" : "58332-8",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#58332-8 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#58332-8\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"58332-8\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "81956-5",
-    "display" : "Date+time of death"
-  }]
-}, "langs":"en-US", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Date and time of death [TimeStamp]",
-  "code" : "81956-5",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#81956-5 (\"Date+time of death\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#81956-5\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"81956-5\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "58332-8",
-    "display" : "Location of death"
-  }]
-}, "langs":"en-US", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Location of death",
-  "code" : "58332-8",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#58332-8 (\"Location of death\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#58332-8\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"58332-8\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "80616-6",
-    "display" : "Date and time pronounced dead [US Standard Certificate of Death]"
-  }]
-}, "langs":"en-US", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Date and time pronounced dead [US Standard Certificate of Death]",
-  "code" : "80616-6",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#80616-6 (\"Date and time pronounced dead [US Standard Certificate of Death]\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#80616-6\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"80616-6\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "system" : "http://loinc.org",
-  "code" : "81956-5"
-}, "valueSet" :null, "langs":"en, en-US", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Date and time of death [TimeStamp]",
-  "code" : "81956-5",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#81956-5 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#81956-5\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at Coding\n3ms http://loinc.org/vs|2.82: Code \"81956-5\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "system" : "http://loinc.org",
-  "code" : "80616-6"
-}, "valueSet" :null, "langs":"en, en-US", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Date and time pronounced dead [US Standard Certificate of Death]",
-  "code" : "80616-6",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#80616-6 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#80616-6\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at Coding\n3ms http://loinc.org/vs|2.82: Code \"80616-6\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "system" : "http://loinc.org",
-  "code" : "58332-8"
-}, "valueSet" :null, "langs":"en, en-US", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Location of death",
-  "code" : "58332-8",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#58332-8 (\"undefined\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#58332-8\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at Coding\n3ms http://loinc.org/vs|2.82: Code \"58332-8\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "81956-5",
-    "display" : "Date+time of death"
-  }]
-}, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Date and time of death [TimeStamp]",
-  "code" : "81956-5",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#81956-5 (\"Date+time of death\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#81956-5\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"81956-5\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "80616-6",
-    "display" : "Date and time pronounced dead [US Standard Certificate of Death]"
-  }]
-}, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Date and time pronounced dead [US Standard Certificate of Death]",
-  "code" : "80616-6",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#80616-6 (\"Date and time pronounced dead [US Standard Certificate of Death]\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#80616-6\"\n3ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n3ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n3ms http://loinc.org/vs|2.82: Code \"80616-6\" found in http://loinc.org|2.82",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://loinc.org",
-    "code" : "58332-8",
-    "display" : "Location of death"
-  }]
-}, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Location of death",
-  "code" : "58332-8",
-  "system" : "http://loinc.org",
-  "version" : "2.82",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n2ms http://loinc.org/vs|2.82: Validate \"[http://loinc.org#58332-8 (\"Location of death\")]\"\n2ms http://loinc.org/vs|2.82: Check \"http://loinc.org#58332-8\"\n4ms http://loinc.org/vs|2.82: CodeSystem found: http://loinc.org|2.82 for http://loinc.org|2.82\n4ms http://loinc.org/vs|2.82: check code in (http://loinc.org) at CodeableConcept.coding[0]\n4ms http://loinc.org/vs|2.82: Code \"58332-8\" found in http://loinc.org|2.82",
+  "diagnostics" : "0ms tx-op\n1ms http://loinc.org/vs|2.83: Validate \"[http://loinc.org#58332-8 (\"undefined\")]\"\n1ms http://loinc.org/vs|2.83: Check \"http://loinc.org#58332-8\"\n1ms http://loinc.org/vs|2.83: CodeSystem found: http://loinc.org|2.83 for http://loinc.org|2.83\n1ms http://loinc.org/vs|2.83: check code in (http://loinc.org) at Coding\n1ms http://loinc.org/vs|2.83: Code \"58332-8\" found in http://loinc.org|2.83",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }

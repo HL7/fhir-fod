@@ -1,5 +1,116 @@
 -------------------------------------------------------------------------------------
 {"code" : {
+  "system" : "http://snomed.info/sct",
+  "code" : "272394005"
+}, "valueSet" :null, "langs":"", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Technique",
+  "code" : "272394005",
+  "system" : "http://snomed.info/sct",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#272394005 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#272394005\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"272394005\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://snomed.info/sct",
+  "code" : "129264002"
+}, "valueSet" :null, "langs":"", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Action",
+  "code" : "129264002",
+  "system" : "http://snomed.info/sct",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#129264002 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#129264002\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"129264002\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://snomed.info/sct",
+  "code" : "386053000"
+}, "valueSet" :null, "langs":"", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Evaluation procedure",
+  "code" : "386053000",
+  "system" : "http://snomed.info/sct",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#386053000 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#386053000\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"386053000\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "coding" : [{
+    "system" : "http://snomed.info/sct",
+    "code" : "16983000",
+    "display" : "Death in hospital"
+  }]
+}, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Death in hospital",
+  "code" : "16983000",
+  "system" : "http://snomed.info/sct",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#16983000 (\"Death in hospital\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#16983000\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at CodeableConcept.coding[0]\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"16983000\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
   "coding" : [{
     "system" : "http://snomed.info/sct",
     "code" : "440081000124100",
@@ -20,132 +131,114 @@ v: {
   "display" : "Death in home",
   "code" : "440081000124100",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#440081000124100 (\"Death in home\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#440081000124100\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at CodeableConcept.coding[0]\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"440081000124100\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#440081000124100 (\"Death in home\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#440081000124100\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at CodeableConcept.coding[0]\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"440081000124100\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
 
 }
 -------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://snomed.info/sct",
-    "code" : "16983000",
-    "display" : "Death in hospital"
-  }]
-}, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en"
-  }]
+{"hierarchical" : false, "valueSet" :{
+  "resourceType" : "ValueSet",
+  "compose" : {
+    "inactive" : true,
+    "include" : [{
+      "system" : "http://snomed.info/sct",
+      "concept" : [{
+        "code" : "63238001",
+        "display" : "Dead on arrival at hospital"
+      },
+      {
+        "code" : "440081000124100",
+        "display" : "Death in home"
+      },
+      {
+        "code" : "440071000124103",
+        "display" : "Death in hospice"
+      },
+      {
+        "code" : "16983000",
+        "display" : "Death in hospital"
+      },
+      {
+        "code" : "450391000124102",
+        "display" : "Death in hospital-based emergency department or outpatient department"
+      },
+      {
+        "code" : "450381000124100",
+        "display" : "Death in nursing home or long term care facility"
+      }]
+    }]
+  }
 }}####
-v: {
-  "display" : "Death in hospital",
-  "code" : "16983000",
-  "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#16983000 (\"Death in hospital\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#16983000\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at CodeableConcept.coding[0]\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"16983000\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://snomed.info/sct",
-    "code" : "440081000124100",
-    "display" : "Death in home"
-  }]
-}, "langs":"en-US", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Death in home",
-  "code" : "440081000124100",
-  "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#440081000124100 (\"Death in home\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#440081000124100\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at CodeableConcept.coding[0]\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"440081000124100\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://snomed.info/sct",
-    "code" : "16983000",
-    "display" : "Death in hospital"
-  }]
-}, "langs":"en-US", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Death in hospital",
-  "code" : "16983000",
-  "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#16983000 (\"Death in hospital\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#16983000\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at CodeableConcept.coding[0]\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"16983000\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
-}
--------------------------------------------------------------------------------------
-{"code" : {
-  "coding" : [{
-    "system" : "http://snomed.info/sct",
-    "code" : "16983000",
-    "display" : "Death in hospital"
-  }]
-}, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
-  "resourceType" : "Parameters",
-  "parameter" : [{
-    "name" : "system-version",
-    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
-  },
-  {
-    "name" : "defaultDisplayLanguage",
-    "valueCode" : "en-US"
-  }]
-}}####
-v: {
-  "display" : "Death in hospital",
-  "code" : "16983000",
-  "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
-  "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#16983000 (\"Death in hospital\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#16983000\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at CodeableConcept.coding[0]\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"16983000\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "issues" : {
-  "resourceType" : "OperationOutcome"
-}
-
+e: {
+  "source" : tx.fhir.org,
+  "valueSet" : {
+  "resourceType" : "ValueSet",
+  "status" : "active",
+  "expansion" : {
+    "identifier" : "urn:uuid:f944e40f-7949-40b7-b028-dcd884d7469b",
+    "timestamp" : "2026-12-17T14:43:17.375Z",
+    "total" : 6,
+    "offset" : 0,
+    "parameter" : [{
+      "name" : "excludeNested",
+      "valueBoolean" : true
+    },
+    {
+      "name" : "includeDefinition",
+      "valueBoolean" : false
+    },
+    {
+      "name" : "offset",
+      "valueInteger" : 0
+    },
+    {
+      "name" : "count",
+      "valueInteger" : 1000
+    },
+    {
+      "name" : "used-codesystem",
+      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901"
+    },
+    {
+      "name" : "system-version",
+      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+    }],
+    "contains" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "63238001",
+      "display" : "Dead on arrival at hospital"
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "code" : "440081000124100",
+      "display" : "Death in home"
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "code" : "440071000124103",
+      "display" : "Death in hospice"
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "code" : "16983000",
+      "display" : "Death in hospital"
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "code" : "450391000124102",
+      "display" : "Death in hospital-based emergency department or outpatient department"
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "code" : "450381000124100",
+      "display" : "Death in nursing home or long term care facility"
+    }]
+  }
+},
+  "error" : ""
 }
 -------------------------------------------------------------------------------------

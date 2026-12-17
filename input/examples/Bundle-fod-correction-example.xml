@@ -1,7 +1,7 @@
 <Bundle xmlns="http://hl7.org/fhir">
     <id value="fod-correction-example" />
     <meta>
-        <profile value="http://somewhere.org/fhir/us/fod/StructureDefinition/fod-notification-bundle" />
+        <profile value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-notification-bundle" />
     </meta>
     <language value="en" />
     <identifier>
@@ -19,7 +19,7 @@
             <MessageHeader>
                 <id value="IL-FOD-2026-0000999" />
                 <meta>
-                    <profile value="http://somewhere.org/fhir/us/fod/StructureDefinition/fod-message-header" />
+                    <profile value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-message-header" />
                 </meta>
                 <language value="en" />
                 <text>
@@ -86,7 +86,7 @@
                     </div>
                 </text>
                 <eventCoding>
-                    <system value="http://somewhere.org/fhir/us/fod/CodeSystem/fod-notification-event-cs" />
+                    <system value="http://hl7.org/fhir/us/fod/CodeSystem/fod-notification-event-cs" />
                     <code value="fact-of-death-notification" />
                 </eventCoding>
                 <destination>
@@ -116,7 +116,7 @@
             <Patient>
                 <id value="fod-decedent-hospital-example" />
                 <meta>
-                    <profile value="http://somewhere.org/fhir/us/fod/StructureDefinition/fod-decedent" />
+                    <profile value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-decedent" />
                 </meta>
                 <language value="en" />
                 <text>
@@ -200,7 +200,7 @@
             <Observation>
                 <id value="fod-death-date-hospital-example" />
                 <meta>
-                    <profile value="http://somewhere.org/fhir/us/fod/StructureDefinition/fod-death-date" />
+                    <profile value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-death-date" />
                 </meta>
                 <language value="en" />
                 <text>
@@ -307,7 +307,7 @@
             <Location>
                 <id value="fod-death-location-hospital-example" />
                 <meta>
-                    <profile value="http://somewhere.org/fhir/us/fod/StructureDefinition/fod-death-location" />
+                    <profile value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-death-location" />
                 </meta>
                 <language value="en" />
                 <text>
@@ -355,7 +355,7 @@
             <Organization>
                 <id value="fod-source-organization-example" />
                 <meta>
-                    <profile value="http://somewhere.org/fhir/us/fod/StructureDefinition/fod-source-organization" />
+                    <profile value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-source-organization" />
                 </meta>
                 <language value="en" />
                 <text>
@@ -418,7 +418,7 @@
             <Provenance>
                 <id value="fod-provenance-hospital-example" />
                 <meta>
-                    <profile value="http://somewhere.org/fhir/us/fod/StructureDefinition/fod-provenance" />
+                    <profile value="http://hl7.org/fhir/us/fod/StructureDefinition/fod-provenance" />
                 </meta>
                 <language value="en" />
                 <text>
